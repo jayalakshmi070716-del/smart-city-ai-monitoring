@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)file:///C:/Users/jayal/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Smart City AI</title>
+
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .container {
+            width: 400px;
+            margin: auto;
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            border: none;
+            background: #38bdf8;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Smart City Monitoring</h1>
+
+        <p>
+            Detect potholes and garbage using AI
+        </p>
+
+        <input type="file">
+
+        <br><br>
+
+        <button onclick="detectIssue()">
+            Detect Issue
+        </button>
+
+        <h2 id="result">AI Detected: Pothole 🚧</h2>
+
+    </div>
+
+    <script>
+
+        function detectIssue() {
+
+            document.getElementById("result").innerHTML =
+                "AI Detected: Pothole 🚧";
+
+        }
+
+    </script>
+
+
+
+</body></html>
